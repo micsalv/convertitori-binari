@@ -28,9 +28,9 @@
 </head>
 <body class="base-lab">
 <header class="lab-header"><div class="lab-brand">BASE <span>/</span> LAB</div><div><label for="lab-tema">Tema </label><select id="lab-tema"><option value="sistema">Sistema</option><option value="chiaro">Chiaro</option><option value="scuro">Scuro</option></select></div></header>
-<div class="lab-layout"><nav class="lab-nav" aria-label="Convertitori"><p>Convertitori</p><a href="../binario-decimale/">01 / Binario ↔ Decimale</a>
-<a href="../base-n/" aria-current="page">02 / Base N ↔ Decimale</a>
-<a href="../potenze-di-2/">03 / Binario ↔ Base 2ⁿ</a><p>prof. Michele Salvemini</p></nav><div class="lab-work">
+<div class="lab-layout"><nav class="lab-nav" aria-label="Convertitori"><p>Convertitori</p><a href="../binario-decimale/" aria-label="01 / Binario ↔ Decimale"><span class="lab-nav-desktop">01 / Binario ↔ Decimale</span><span class="lab-nav-mobile" aria-hidden="true"><strong>01</strong>Bin ↔ Dec</span></a>
+<a href="../base-n/" aria-current="page" aria-label="02 / Base N ↔ Decimale"><span class="lab-nav-desktop">02 / Base N ↔ Decimale</span><span class="lab-nav-mobile" aria-hidden="true"><strong>02</strong>Base N ↔ Dec</span></a>
+<a href="../potenze-di-2/" aria-label="03 / Binario ↔ Base 2ⁿ"><span class="lab-nav-desktop">03 / Binario ↔ Base 2ⁿ</span><span class="lab-nav-mobile" aria-hidden="true"><strong>03</strong>Bin ↔ 2ⁿ</span></a><p>prof. Michele Salvemini</p></nav><div class="lab-work">
 
     <!-- Set di icone (SVG inline): nessuna dipendenza esterna, funziona anche offline -->
     <svg class="visually-hidden" aria-hidden="true" focusable="false">
@@ -186,8 +186,8 @@
                             <tr>
                                 <th scope="col">Passo</th>
                                 <th scope="col" id="intestazione-divisione">Divisione (&divide; 2)</th>
-                                <th scope="col">Quoziente</th>
-                                <th scope="col">Resto (Cifra)</th>
+                                <th scope="col" aria-label="Quoziente"><span class="lab-th-desktop">Quoziente</span><span class="lab-th-mobile" aria-hidden="true">Quoz.</span></th>
+                                <th scope="col" aria-label="Resto (Cifra)"><span class="lab-th-desktop">Resto (Cifra)</span><span class="lab-th-mobile" aria-hidden="true">Resto</span></th>
                             </tr>
                         </thead>
                         <tbody id="corpo-tabella-divisioni"></tbody>

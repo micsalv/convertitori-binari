@@ -96,3 +96,109 @@ body.base-lab {margin:0;max-width:none;padding:0;font-family:Arial,Helvetica,san
         flex-basis: 100%;
     }
 }
+
+/* Preview 04 - etichette compatte: il testo completo resta disponibile
+   su desktop e come nome accessibile dei collegamenti. */
+.lab-nav-mobile, .lab-th-mobile {
+    display: none;
+}
+
+@media screen and (max-width: 850px) {
+    .lab-nav {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        overflow: visible;
+        gap: 5px;
+    }
+    .lab-nav a {
+        min-width: 0;
+        min-height: 48px;
+        padding: 8px 4px;
+        border-left: 0;
+        text-align: center;
+        font-size: .78rem;
+    }
+    .lab-nav-desktop {
+        display: none;
+    }
+    .lab-nav-mobile {
+        display: block;
+    }
+    .lab-nav-mobile strong {
+        display: block;
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .base-lab .masthead h1 {
+        font-size: 1.3rem;
+        line-height: 1.25;
+    }
+    .base-lab .masthead {
+        margin-bottom: 12px;
+        padding-bottom: 12px;
+    }
+    .base-lab .widget-card, .base-lab .scheda-stampa {
+        padding: 12px;
+        min-width: 0;
+    }
+    .base-lab .widget-title {
+        font-size: 1rem;
+        line-height: 1.35;
+        gap: 6px;
+    }
+    .base-lab .print-btn {
+        width: 100%;
+    }
+    .base-lab .bit-container {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 6px;
+        overflow: visible;
+    }
+    .base-lab .bit-column {
+        min-width: 0;
+        padding: 6px 3px;
+    }
+    .base-lab .bit-box {
+        min-width: 0;
+        min-height: 48px;
+        padding: 0;
+    }
+    /* Le tabelle mantengono lo scorrimento locale per valori molto lunghi. */
+    .base-lab .table-scroll {
+        max-width: 100%;
+        min-width: 0;
+    }
+    .base-lab .table-divs {
+        font-size: .84rem;
+    }
+    .base-lab .table-divs th,
+    .base-lab .table-divs td {
+        padding: 8px 4px;
+    }
+    .lab-th-desktop {
+        display: none;
+    }
+    .lab-th-mobile {
+        display: inline;
+    }
+    .base-lab [aria-labelledby="titolo-base"] .slider-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 6px 10px;
+        align-items: center;
+    }
+    .base-lab [aria-labelledby="titolo-base"] .slider-row label {
+        grid-column: 1 / -1;
+    }
+    .base-lab #slider-base {
+        width: 100%;
+        min-width: 0;
+    }
+    .base-lab #display-base {
+        width: auto;
+        min-width: 3ch;
+        padding: 4px 8px;
+    }
+}
