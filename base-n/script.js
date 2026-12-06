@@ -36,9 +36,9 @@ const cCifre = "0123456789ABCDEF";
 const cBaseMinima = 2;
 const cBaseMassima = 16;
 
-// Valore massimo del numero da convertire (8 bit): mantiene
-// la coerenza con il convertitore binario-decimale della stessa serie
-const cValoreMassimo = 255;
+// Il limite del generatore casuale non limita le conversioni manuali.
+const cMassimoCasuale = 255;
+const cValoreMassimo = Number.MAX_SAFE_INTEGER;
 
 // Durata (in millisecondi) dell'effetto "pop" sui risultati
 const cDurataPop = 250;
@@ -117,6 +117,9 @@ function calcolaDecimaleDaBaseN(stringa, base) {
 
         const contributo = valoreCifra * peso;
         valore += contributo;
+        if (!Number.isSafeInteger(contributo) || !Number.isSafeInteger(valore)) {
+            return null;
+        }
 
         // Ogni riga dello sviluppo mostra posizione, cifra, peso
         // e contributo: e' il metodo posizionale reso esplicito
@@ -152,6 +155,7 @@ function aggiornaCalcoloPosizionale() {
             "<tr><td colspan=\"4\">-</td></tr>";
         risultato.classList.add("errore");
         risultato.innerHTML =
+            "Numero non valido o oltre il limite di precisione degli interi (9007199254740991). " +
             "La cifra inserita non e' valida in base " + baseDestinazione +
             ". Ricorda: in base " + baseDestinazione + " le cifre ammissibili" +
             " vanno da 0 a " + (baseDestinazione - 1) +
@@ -378,6 +382,8 @@ function gestisciInputBaseN(valore) {
     if (conversione !== null) {
         numeroDecimale = conversione.valore;
         document.getElementById("input-decimale").value = numeroDecimale;
+        document.getElementById("input-decimale").removeAttribute("aria-invalid");
+        document.getElementById("errore-decimale").textContent = "";
         stringaBaseN = conversione.pulita;   // forma canonica
     }
     animaPosizionale = true;
@@ -385,16 +391,18 @@ function gestisciInputBaseN(valore) {
     animaTabellone();
 }
 
-// Campo decimale: il valore viene limitato all'intervallo 0-255,
-// coerente con 8 bit
+// Valida il numero senza troncarlo o alterare il valore inserito.
 function gestisciInputDecimale(valore) {
-    let numero = parseInt(valore, 10);
-    if (isNaN(numero) || numero < 0) {
-        numero = 0;
+    const campo = document.getElementById("input-decimale");
+    const errore = document.getElementById("errore-decimale");
+    const numero = Number(valore);
+    if (!/^\d+$/.test(valore) || !Number.isSafeInteger(numero) || numero < 0 || numero > cValoreMassimo) {
+        campo.setAttribute("aria-invalid", "true");
+        errore.textContent = "Inserisci un intero da 0 a 9007199254740991. I risultati restano quelli dell'ultimo valore valido.";
+        return;
     }
-    if (numero > cValoreMassimo) {
-        numero = cValoreMassimo;
-    }
+    campo.removeAttribute("aria-invalid");
+    errore.textContent = "";
     numeroDecimale = numero;
     stringaBaseN = convertiInBaseN(numeroDecimale, baseDestinazione);
     animaDivisioni = true;
@@ -419,9 +427,11 @@ function gestisciSlider(valore) {
 // Estrae un intero casuale tra 0 e 255: Math.random() restituisce un reale
 // in [0, 1), moltiplicato per 256 e troncato da' un intero da 0 a 255
 function estraiNumeroCasuale() {
-    numeroDecimale = Math.floor(Math.random() * (cValoreMassimo + 1));
+    numeroDecimale = Math.floor(Math.random() * (cMassimoCasuale + 1));
     stringaBaseN = convertiInBaseN(numeroDecimale, baseDestinazione);
     document.getElementById("input-decimale").value = numeroDecimale;
+    document.getElementById("input-decimale").removeAttribute("aria-invalid");
+    document.getElementById("errore-decimale").textContent = "";
     animaDivisioni = true;
     animaPosizionale = true;
     aggiornaTutto();

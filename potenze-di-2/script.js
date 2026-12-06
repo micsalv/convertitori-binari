@@ -20,13 +20,13 @@
 // ---------------------------------------------------------------
 
 // Massimo numero di bit gestiti
-const MAX_BIT = 32;
+const cNumeroBitMassimo = 32;
 
 // Cifre disponibili fino alla base 32 (0..9, A..V, con V = 31)
-const SIMBOLI = "0123456789ABCDEFGHIJKLMNOPQRSTUV";
+const cSimboli = "0123456789ABCDEFGHIJKLMNOPQRSTUV";
 
 // Base -> quanti bit servono per ogni cifra (log2 della base)
-const BASI = {
+const cBasi = {
     4:  { bitPerCifra: 2 },
     8:  { bitPerCifra: 3 },
     16: { bitPerCifra: 4 },
@@ -47,10 +47,10 @@ let baseCorrente = 16;
 // 3. Funzioni di supporto
 // ---------------------------------------------------------------
 
-// Estrae solo i caratteri 0/1 da una stringa, tronca a MAX_BIT
+// Estrae solo i caratteri 0/1 da una stringa, tronca a cNumeroBitMassimo
 function normalizzaBinario(testo) {
     const soloBit = testo.replace(/[^01]/g, "");
-    return soloBit.slice(0, MAX_BIT);
+    return soloBit.slice(0, cNumeroBitMassimo);
 }
 
 // Raggruppa una stringa binaria in blocchi di n bit partendo da destra.
@@ -84,12 +84,12 @@ function raggruppaBit(stringaBinaria, n) {
 
 // Converte un gruppo binario nella cifra (simbolo) della base 2^n
 function gruppoInCifra(gruppo) {
-    return SIMBOLI[parseInt(gruppo, 2)];
+    return cSimboli[parseInt(gruppo, 2)];
 }
 
 // Converte un carattere nella sua cifra decimale, o -1 se non valido
 function cifraInValore(carattere, base) {
-    const indice = SIMBOLI.indexOf(carattere.toUpperCase());
+    const indice = cSimboli.indexOf(carattere.toUpperCase());
     if (indice < 0 || indice >= base) return -1;
     return indice;
 }
@@ -106,7 +106,7 @@ function lunghezzaSignificativa(stringaBinaria) {
 // ---------------------------------------------------------------
 
 function aggiornaBinarioVersoBase() {
-    const n = BASI[baseCorrente].bitPerCifra;
+    const n = cBasi[baseCorrente].bitPerCifra;
     const contenitore = document.getElementById("gruppi-bit");
     contenitore.innerHTML = "";
 
@@ -117,7 +117,7 @@ function aggiornaBinarioVersoBase() {
         info.textContent = "Nessun bit inserito.";
     } else {
         info.textContent =
-            "Bit inseriti: " + lunghezza + " / " + MAX_BIT +
+            "Bit inseriti: " + lunghezza + " / " + cNumeroBitMassimo +
             "  ·  bit per cifra in base " + baseCorrente + ": " + n;
     }
 
@@ -196,7 +196,7 @@ function aggiornaBinarioVersoBase() {
 // ---------------------------------------------------------------
 
 function aggiornaBaseVersoBinario(stringaCifre) {
-    const n = BASI[baseCorrente].bitPerCifra;
+    const n = cBasi[baseCorrente].bitPerCifra;
     const corpo = document.getElementById("corpo-tabella-espansione");
     corpo.innerHTML = "";
 
@@ -289,6 +289,32 @@ function gestisciInputCifre(testo) {
     if (document.getElementById("input-cifre").value !== pulito) {
         document.getElementById("input-cifre").value = pulito;
     }
+    // La conversione inversa aggiorna anche il primo widget, senza perdere bit significativi.
+    const n = cBasi[baseCorrente].bitPerCifra;
+    let binario = "";
+    for (let i = 0; i < pulito.length; i++) {
+        const valore = cifraInValore(pulito[i], baseCorrente);
+        if (valore < 0) {
+            aggiornaBaseVersoBinario(pulito);
+            return;
+        }
+        binario += valore.toString(2).padStart(n, "0");
+    }
+    // Elimina solo gli zeri iniziali necessari per rispettare il limite di ingresso.
+    while (binario.length > cNumeroBitMassimo && binario[0] === "0") {
+        binario = binario.slice(1);
+    }
+    if (binario.length > cNumeroBitMassimo) {
+        aggiornaBaseVersoBinario(pulito);
+        document.getElementById("risultato-x2b").textContent =
+            "Il valore supera 32 bit significativi: la sezione 1 resta invariata.";
+        return;
+    }
+    binarioCorrente = binario;
+    document.getElementById("input-binario").value = binarioCorrente;
+    aggiornaBinarioVersoBase();
+    // Conserva la rappresentazione digitata, anche se contiene zeri iniziali.
+    document.getElementById("input-cifre").value = pulito;
     aggiornaBaseVersoBinario(pulito);
 }
 

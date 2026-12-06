@@ -68,3 +68,13 @@ body.base-lab {margin:0;max-width:none;padding:0;font-family:Arial,Helvetica,san
  .lab-layout,.lab-work {display:block;padding:0;margin:0;}
  .lab-oculto {display:block!important;}
 }
+
+/* Il selettore della base governa entrambi i procedimenti. */
+@media screen and (min-width:1250px) {
+    .base-lab main > [aria-labelledby="titolo-base"] { grid-column:1/-1; }
+}
+@media screen {
+    #errore-decimale { color:var(--colore-errore); flex-basis:100%; }
+    .base-lab .tabellone-valore { overflow-wrap:anywhere; word-break:break-all; }
+    .base-lab .tabellone-pannello { min-width:0; }
+}
