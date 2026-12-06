@@ -14,8 +14,13 @@
     <meta name="author" content="prof. Michele SALVEMINI">
     <title>Convertitore Binario &harr; Base 2<sup>n</sup> (32 bit)</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../base-lab/style.css">
 </head>
-<body>
+<body class="base-lab">
+<header class="lab-header"><div class="lab-brand">BASE <span>/</span> LAB</div><div><label for="lab-tema">Tema </label><select id="lab-tema"><option value="sistema">Sistema</option><option value="chiaro">Chiaro</option><option value="scuro">Scuro</option></select></div></header>
+<div class="lab-layout"><nav class="lab-nav" aria-label="Convertitori"><p>Convertitori</p><a href="../binario-decimale/">01 / Binario ↔ Decimale</a>
+<a href="../base-n/">02 / Base N ↔ Decimale</a>
+<a href="../potenze-di-2/" aria-current="page">03 / Binario ↔ Base 2ⁿ</a><p>prof. Michele Salvemini</p></nav><div class="lab-work">
 
     <header class="masthead">
         <div>
@@ -25,10 +30,11 @@
         <button type="button" id="pulsante-stampa" class="print-btn">Stampa PDF</button>
     </header>
 
-    <main>
+    <div class="lab-tabs" role="group" aria-label="Sezioni didattiche"><button type="button" data-sezione="laboratorio" aria-pressed="true">Laboratorio</button><button type="button" data-sezione="teoria" aria-pressed="false">Quadro teorico</button><button type="button" data-sezione="esercizio" aria-pressed="false">Esercizio guidato</button></div>
+<main>
 
         <!-- WIDGET 1: BINARIO -> BASE 2^n -->
-        <section class="widget-card" aria-labelledby="titolo-b2x">
+        <section data-lab-sezione="laboratorio" class="widget-card" aria-labelledby="titolo-b2x">
             <h2 class="widget-title" id="titolo-b2x">
                 <span>1. Da Binario a Base 2<sup>n</sup></span>
                 <span class="widget-suggerimento">Inserisci fino a 32 bit (solo 0 e 1)</span>
@@ -61,7 +67,7 @@
         </section>
 
         <!-- WIDGET 2: BASE 2^n -> BINARIO -->
-        <section class="widget-card" aria-labelledby="titolo-x2b">
+        <section data-lab-sezione="laboratorio" class="widget-card" aria-labelledby="titolo-x2b">
             <h2 class="widget-title" id="titolo-x2b">
                 <span>2. Da Base 2<sup>n</sup> a Binario</span>
                 <span class="widget-suggerimento">Ogni cifra viene espansa in un gruppo di bit</span>
@@ -94,7 +100,7 @@
         </section>
 
         <!-- SCHEDA RIEPILOGATIVA -->
-        <section class="scheda-stampa" aria-labelledby="titolo-scheda">
+        <section data-lab-sezione="teoria" class="scheda-stampa" aria-labelledby="titolo-scheda">
             <div class="scheda-intestazione">
                 <h2 id="titolo-scheda">Report Sintetico &amp; Quadro Teorico</h2>
                 <p>Il metodo dei raggruppamenti dei bit per le basi potenza di 2.</p>
@@ -146,7 +152,9 @@
                 <li>Si concatenano i gruppi: il risultato &egrave; il numero binario.</li>
             </ol>
 
-            <div class="esercizio-box">
+            </section>
+<section class="scheda-stampa lab-esercizio" data-lab-sezione="esercizio" aria-label="Esercizio guidato">
+<div class="esercizio-box">
                 <h4>Esercizio di verifica guidato</h4>
                 <p>Convertire <strong>10110111<sub>2</sub></strong> in esadecimale e in ottale, poi verificare la riprova.</p>
                 <div class="esercizio-colonne">
@@ -173,6 +181,8 @@ Ottale (n=3):
         <span>prof. Michele SALVEMINI</span>
     </footer>
 
-    <script src="script.js"></script>
+    </div></div>
+<script src="script.js"></script>
+<script src="../base-lab/script.js"></script>
 </body>
 </html>

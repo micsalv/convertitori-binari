@@ -24,8 +24,13 @@
     <meta name="author" content="prof. Michele SALVEMINI">
     <title>Convertitore Base N &harr; Base 10</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../base-lab/style.css">
 </head>
-<body>
+<body class="base-lab">
+<header class="lab-header"><div class="lab-brand">BASE <span>/</span> LAB</div><div><label for="lab-tema">Tema </label><select id="lab-tema"><option value="sistema">Sistema</option><option value="chiaro">Chiaro</option><option value="scuro">Scuro</option></select></div></header>
+<div class="lab-layout"><nav class="lab-nav" aria-label="Convertitori"><p>Convertitori</p><a href="../binario-decimale/">01 / Binario ↔ Decimale</a>
+<a href="../base-n/" aria-current="page">02 / Base N ↔ Decimale</a>
+<a href="../potenze-di-2/">03 / Binario ↔ Base 2ⁿ</a><p>prof. Michele Salvemini</p></nav><div class="lab-work">
 
     <!-- Set di icone (SVG inline): nessuna dipendenza esterna, funziona anche offline -->
     <svg class="visually-hidden" aria-hidden="true" focusable="false">
@@ -82,7 +87,7 @@
     <!-- Tabellone: riassume lo stato corrente (valore decimale e numero nella base scelta).
          E' solo visivo (aria-hidden): le stesse informazioni sono annunciate
          dai riquadri dei risultati, che hanno aria-live -->
-    <section class="tabellone" aria-hidden="true">
+    <section data-lab-sezione="laboratorio" class="tabellone" aria-hidden="true">
         <div class="tabellone-pannello">
             <span class="tabellone-etichetta">Decimale</span>
             <span class="tabellone-valore" id="tabellone-decimale">45</span>
@@ -96,13 +101,14 @@
         </div>
     </section>
 
-    <main>
+    <div class="lab-tabs" role="group" aria-label="Sezioni didattiche"><button type="button" data-sezione="laboratorio" aria-pressed="true">Laboratorio</button><button type="button" data-sezione="teoria" aria-pressed="false">Quadro teorico</button><button type="button" data-sezione="esercizio" aria-pressed="false">Esercizio guidato</button></div>
+<main>
 
         <!-- Scelta della base di destinazione: slider con lettura grande.
              L'intervallo [2, 16] e' fisso, quindi lo slider vincola da solo
              la scelta a valori validi, senza bisogno di messaggi di errore.
              Il valore scelto vale per entrambi i widget. -->
-        <section class="widget-card" aria-labelledby="titolo-base">
+        <section data-lab-sezione="laboratorio" class="widget-card" aria-labelledby="titolo-base">
             <h2 class="widget-title" id="titolo-base">
                 <span>Base di conversione N</span>
                 <span class="widget-suggerimento">Una sola base per tutti i widget</span>
@@ -125,7 +131,7 @@
         </section>
 
         <!-- WIDGET 1: BASE N -> DECIMALE -->
-        <section class="widget-card" aria-labelledby="titolo-n2d">
+        <section data-lab-sezione="laboratorio" class="widget-card" aria-labelledby="titolo-n2d">
             <h2 class="widget-title" id="titolo-n2d">
                 <span>1. Conversione da Base N a Decimale (Calcolo Posizionale)</span>
                 <span class="widget-suggerimento">Inserisci un numero nella base scelta</span>
@@ -156,7 +162,7 @@
         </section>
 
         <!-- WIDGET 2: DECIMALE -> BASE N -->
-        <section class="widget-card" aria-labelledby="titolo-d2n">
+        <section data-lab-sezione="laboratorio" class="widget-card" aria-labelledby="titolo-d2n">
             <h2 class="widget-title" id="titolo-d2n">
                 <span>2. Conversione da Decimale a Base N (Divisioni Successive)</span>
                 <span class="widget-suggerimento">Modifica il valore per vedere i passaggi</span>
@@ -197,7 +203,7 @@
         </section>
 
         <!-- SCHEDA RIEPILOGATIVA STAMPABILE -->
-        <section class="scheda-stampa" aria-labelledby="titolo-scheda">
+        <section data-lab-sezione="teoria" class="scheda-stampa" aria-labelledby="titolo-scheda">
             <div class="scheda-intestazione">
                 <h2 id="titolo-scheda">Report Sintetico &amp; Quadro Teorico</h2>
                 <p>Riepilogo delle regole di conversione tra base 10 e base N in formato stampabile (PDF).</p>
@@ -256,7 +262,9 @@
                 <li>Si moltiplica ogni cifra per il proprio peso e si sommano tutti i contributi.</li>
             </ol>
 
-            <div class="esercizio-box">
+            </section>
+<section class="scheda-stampa lab-esercizio" data-lab-sezione="esercizio" aria-label="Esercizio guidato">
+<div class="esercizio-box">
                 <h4>Esercizio di verifica guidato</h4>
                 <p>Convertire il numero decimale <strong>255<sub>10</sub></strong> in base 16 ed eseguire la riprova posizionale:</p>
                 <div class="esercizio-colonne">
@@ -283,6 +291,8 @@
         <span> prof. Michele SALVEMINI</span>
     </footer>
 
-    <script src="script.js"></script>
+    </div></div>
+<script src="script.js"></script>
+<script src="../base-lab/script.js"></script>
 </body>
 </html>
