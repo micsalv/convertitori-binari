@@ -1,7 +1,8 @@
+![BASE / LAB — Sistemi di numerazione](./banner.svg)
 
-# Convertitori di Base
+# BASE / LAB — Sistemi di numerazione
 
-**Computer Science Education / 02**
+**Computer Science Education / 02 · Versione 2.0.0**
 
 Strumenti didattici interattivi per lo studio dei sistemi di numerazione e dei metodi di conversione tra basi differenti.
 
@@ -16,8 +17,12 @@ Il progetto è rivolto a studenti e docenti della scuola secondaria di secondo g
 | Strumento | Metodo | Caratteristiche |
 |---|---|---|
 | [Binario ↔ Decimale](https://micsalv.github.io/convertitori-binari/binario-decimale/) | Calcolo posizionale e divisioni successive | Pulsanti interattivi dei bit, visualizzazione dei pesi e tabella delle divisioni |
-| [Base N ↔ Decimale](https://micsalv.github.io/convertitori-binari/base-n/) | Generalizzazione dei metodi di conversione | Selezione di una base intera da 2 a 16 e visualizzazione dei passaggi |
-| [Binario ↔ Base 2ⁿ](https://micsalv.github.io/convertitori-binari/potenze-di-2/) | Raggruppamento ed espansione dei bit | Basi 4, 8, 16 e 32, ingresso binario fino a 32 bit e padding |
+| [Base N ↔ Decimale](https://micsalv.github.io/convertitori-binari/base-n/) | Generalizzazione dei metodi di conversione | Basi intere da 2 a 16, interi non negativi fino a 9007199254740991, visualizzazione dei passaggi |
+| [Binario ↔ Base 2ⁿ](https://micsalv.github.io/convertitori-binari/potenze-di-2/) | Raggruppamento ed espansione dei bit | Basi 4, 8, 16 e 32, ingresso binario fino a 32 bit, padding e sincronizzazione reciproca |
+
+### Interfaccia comune
+
+Navigazione tra i tre moduli, sezioni Laboratorio, Quadro teorico ed Esercizio guidato, tema chiaro/scuro o automatico e layout responsive. Il modulo 01 conserva il limite di 8 bit; nel modulo 02 il generatore casuale resta nell'intervallo 0–255.
 
 ## 02 / Obiettivi didattici
 
@@ -55,7 +60,8 @@ Ogni strumento comprende una scheda teorica, un esercizio guidato e la possibili
 
 ## 05 / Struttura del repository
 
-- `index.html`: pagina di accesso agli strumenti.
+- `index.html`: accesso diretto al primo modulo.
+- `base-lab/`: stile e comportamento condivisi.
 - `binario-decimale/`: conversioni binario-decimale.
 - `base-n/`: conversioni tra base N e decimale.
 - `potenze-di-2/`: conversioni mediante raggruppamento dei bit.
@@ -68,7 +74,11 @@ Ogni strumento mantiene separati struttura, stile e comportamento.
 
 Escape room, flashcard e risorse didattiche interattive per l'insegnamento della programmazione e dei fondamenti dell'Informatica.
 
-## 07 / Licenza
+## 07 / Versioni
+
+Consulta il [CHANGELOG](CHANGELOG.md) per le modifiche della versione 2.0.0.
+
+## 08 / Licenza
 
 Il progetto è distribuito con licenza MIT.
 

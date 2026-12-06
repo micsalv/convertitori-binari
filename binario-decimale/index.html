@@ -22,8 +22,13 @@
     <meta name="author" content="prof. Michele SALVEMINI">
     <title>Convertitore ed Eserciziario Binario-Decimale</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../base-lab/style.css">
 </head>
-<body>
+<body class="base-lab">
+<header class="lab-header"><div class="lab-brand">BASE <span>/</span> LAB</div><div><label for="lab-tema">Tema </label><select id="lab-tema"><option value="sistema">Sistema</option><option value="chiaro">Chiaro</option><option value="scuro">Scuro</option></select></div></header>
+<div class="lab-layout"><nav class="lab-nav" aria-label="Convertitori"><p>Convertitori</p><a href="../binario-decimale/" aria-current="page" aria-label="01 / Binario ↔ Decimale"><span class="lab-nav-desktop">01 / Binario ↔ Decimale</span><span class="lab-nav-mobile" aria-hidden="true"><strong>01</strong>Bin ↔ Dec</span></a>
+<a href="../base-n/" aria-label="02 / Base N ↔ Decimale"><span class="lab-nav-desktop">02 / Base N ↔ Decimale</span><span class="lab-nav-mobile" aria-hidden="true"><strong>02</strong>Base N ↔ Dec</span></a>
+<a href="../potenze-di-2/" aria-label="03 / Binario ↔ Base 2ⁿ"><span class="lab-nav-desktop">03 / Binario ↔ Base 2ⁿ</span><span class="lab-nav-mobile" aria-hidden="true"><strong>03</strong>Bin ↔ 2ⁿ</span></a><p>prof. Michele Salvemini</p></nav><div class="lab-work">
 
     <!-- Set di icone (SVG inline): nessuna dipendenza esterna, funziona anche offline -->
     <svg class="visually-hidden" aria-hidden="true" focusable="false">
@@ -84,7 +89,7 @@
     <!-- Tabellone: riassume lo stato corrente (valore decimale e binario).
          E' solo visivo (aria-hidden): le stesse informazioni sono annunciate
          dai riquadri dei risultati, che hanno aria-live -->
-    <section class="tabellone" aria-hidden="true">
+    <section data-lab-sezione="laboratorio" class="tabellone" aria-hidden="true">
         <div class="tabellone-pannello">
             <span class="tabellone-etichetta">Decimale</span>
             <span class="tabellone-valore" id="tabellone-decimale">45</span>
@@ -98,10 +103,11 @@
         </div>
     </section>
 
-    <main>
+    <div class="lab-tabs" role="group" aria-label="Sezioni didattiche"><button type="button" data-sezione="laboratorio" aria-pressed="true">Laboratorio</button><button type="button" data-sezione="teoria" aria-pressed="false">Quadro teorico</button><button type="button" data-sezione="esercizio" aria-pressed="false">Esercizio guidato</button></div>
+<main>
 
         <!-- WIDGET 1: BINARIO -> DECIMALE -->
-        <section class="widget-card" aria-labelledby="titolo-b2d">
+        <section data-lab-sezione="laboratorio" class="widget-card" aria-labelledby="titolo-b2d">
             <h2 class="widget-title" id="titolo-b2d">
                 <span>1. Conversione da Binario a Decimale (Calcolo Posizionale)</span>
                 <span class="widget-suggerimento">Tocca le caselle dei bit per modificarli</span>
@@ -124,7 +130,7 @@
         </section>
 
         <!-- WIDGET 2: DECIMALE -> BINARIO -->
-        <section class="widget-card" aria-labelledby="titolo-d2b">
+        <section data-lab-sezione="laboratorio" class="widget-card" aria-labelledby="titolo-d2b">
             <h2 class="widget-title" id="titolo-d2b">
                 <span>2. Conversione da Decimale a Binario (Divisioni Successive)</span>
                 <span class="widget-suggerimento">Imposta un valore per vedere i passaggi</span>
@@ -147,8 +153,8 @@
                             <tr>
                                 <th scope="col">Passo</th>
                                 <th scope="col">Divisione (&divide; 2)</th>
-                                <th scope="col">Quoziente</th>
-                                <th scope="col">Resto (Bit)</th>
+                                <th scope="col" aria-label="Quoziente"><span class="lab-th-desktop">Quoziente</span><span class="lab-th-mobile" aria-hidden="true">Quoz.</span></th>
+                                <th scope="col" aria-label="Resto (Bit)"><span class="lab-th-desktop">Resto (Bit)</span><span class="lab-th-mobile" aria-hidden="true">Resto</span></th>
                             </tr>
                         </thead>
                         <tbody id="corpo-tabella-divisioni"></tbody>
@@ -165,7 +171,7 @@
         </section>
 
         <!-- SCHEDA RIEPILOGATIVA STAMPABILE -->
-        <section class="scheda-stampa" aria-labelledby="titolo-scheda">
+        <section data-lab-sezione="teoria" class="scheda-stampa" aria-labelledby="titolo-scheda">
             <div class="scheda-intestazione">
                 <h2 id="titolo-scheda">Report Sintetico &amp; Quadro Teorico</h2>
                 <p>Riepilogo delle regole di conversione in formato stampabile (PDF).</p>
@@ -226,7 +232,9 @@
                 <li>Il numero binario corrispondente &egrave; dato dalla sequenza dei resti letti dall'ultimo calcolato (MSB) fino al primo (LSB).</li>
             </ol>
 
-            <div class="esercizio-box">
+            </section>
+<section class="scheda-stampa lab-esercizio" data-lab-sezione="esercizio" aria-label="Esercizio guidato">
+<div class="esercizio-box">
                 <h4>Esercizio di verifica guidato</h4>
                 <p>Convertire il numero decimale <strong>77<sub>10</sub></strong> in binario ed eseguire la riprova posizionale:</p>
                 <div class="esercizio-colonne">
@@ -258,6 +266,8 @@
         <span> prof. Michele SALVEMINI</span>
     </footer>
 
-    <script src="script.js"></script>
+    </div></div>
+<script src="script.js"></script>
+<script src="../base-lab/script.js"></script>
 </body>
 </html>
