@@ -1,18 +1,81 @@
-# Convertitori di Base – Strumenti Didattici
 
-Strumenti interattivi per lo studio delle conversioni tra sistemi di numerazione.
+# Convertitori di Base
 
-**Autore:** prof. Michele Salvemini
+**Computer Science Education / 02**
 
-## Strumenti disponibili
+Strumenti didattici interattivi per lo studio dei sistemi di numerazione e dei metodi di conversione tra basi differenti.
 
-| # | Strumento | Descrizione | Link |
-|---|-----------|-------------|------|
-| 1 | Binario ↔ Decimale | Conversione posizionale e divisioni successive | [Apri](./binario-decimale/) |
-| 2 | Base N ↔ Decimale | Conversione generica tra base N e decimale | [Apri](./base-n/) |
-| 3 | Binario ↔ Base 2 elevato a n | Raggruppamento dei bit (base 4, 8, 16, 32) | [Apri](./potenze-di-2/) |
+Il progetto è rivolto a studenti e docenti della scuola secondaria di secondo grado, con particolare riferimento al Liceo Scientifico – opzione Scienze Applicate.
 
-## Come usarli
+**Autore:** [Michele Salvemini](https://github.com/micsalv)
 
-Basta aprire il link nel browser: non serve installare nulla.
-Per esercitarsi, modifica i valori e osserva i passaggi che vengono mostrati.
+[Accedi agli strumenti interattivi](https://micsalv.github.io/convertitori-binari/)
+
+## 01 / Strumenti disponibili
+
+| Strumento | Metodo | Caratteristiche |
+|---|---|---|
+| [Binario ↔ Decimale](https://micsalv.github.io/convertitori-binari/binario-decimale/) | Calcolo posizionale e divisioni successive | Pulsanti interattivi dei bit, visualizzazione dei pesi e tabella delle divisioni |
+| [Base N ↔ Decimale](https://micsalv.github.io/convertitori-binari/base-n/) | Generalizzazione dei metodi di conversione | Selezione di una base intera da 2 a 16 e visualizzazione dei passaggi |
+| [Binario ↔ Base 2ⁿ](https://micsalv.github.io/convertitori-binari/potenze-di-2/) | Raggruppamento ed espansione dei bit | Basi 4, 8, 16 e 32, ingresso binario fino a 32 bit e padding |
+
+## 02 / Obiettivi didattici
+
+- Comprendere il funzionamento dei sistemi di numerazione posizionali.
+- Comprendere il significato del peso delle cifre.
+- Applicare il metodo delle divisioni successive.
+- Generalizzare i procedimenti di conversione.
+- Comprendere il metodo del raggruppamento dei bit.
+- Verificare autonomamente i risultati e individuare eventuali errori.
+
+## 03 / Utilizzo didattico
+
+Gli strumenti sono utilizzabili direttamente nel browser, da computer, tablet o smartphone, senza installare programmi aggiuntivi.
+
+### Percorso consigliato
+
+1. Binario ↔ Decimale: introduzione ai metodi di conversione.
+2. Base N ↔ Decimale: generalizzazione dei procedimenti.
+3. Binario ↔ Base 2ⁿ: applicazione del metodo dei raggruppamenti.
+
+### Metodo di lavoro
+
+Prima di utilizzare il convertitore, eseguire il procedimento manualmente.
+
+Utilizzare successivamente lo strumento per verificare il risultato, osservare i passaggi e individuare eventuali errori.
+
+Ogni strumento comprende una scheda teorica, un esercizio guidato e la possibilità di stampare il materiale in formato PDF attraverso il browser.
+
+## 04 / Tecnologie
+
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
+
+## 05 / Struttura del repository
+
+- `index.html`: pagina di accesso agli strumenti.
+- `binario-decimale/`: conversioni binario-decimale.
+- `base-n/`: conversioni tra base N e decimale.
+- `potenze-di-2/`: conversioni mediante raggruppamento dei bit.
+
+Ogni strumento mantiene separati struttura, stile e comportamento.
+
+## 06 / Altri progetti didattici
+
+[Didattica Informatica](https://github.com/micsalv/didattica-informatica)
+
+Escape room, flashcard e risorse didattiche interattive per l'insegnamento della programmazione e dei fondamenti dell'Informatica.
+
+## 07 / Licenza
+
+Il progetto è distribuito con licenza MIT.
+
+Per ulteriori informazioni consultare il file [LICENSE](LICENSE).
+
+---
+
+Se ritieni utile questo progetto, puoi sostenerne la diffusione assegnando una Star al repository o condividendolo con altri docenti.
+
+**Michele Salvemini · Computer Science Education**
