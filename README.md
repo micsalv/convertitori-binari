@@ -1,6 +1,6 @@
 ![BASE / LAB — Sistemi di numerazione](./banner.svg)
 
-# BASE / LAB — Sistemi di numerazione
+# BASE / LAB - Sistemi di numerazione
 
 **Computer Science Education / 02 · Versione 2.0.0**
 
