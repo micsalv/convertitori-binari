@@ -2,7 +2,7 @@
 
 # BASE / LAB — Sistemi di numerazione
 
-**Computer Science Education / 02 · Versione 2.0.0 (candidata alla release)**
+**Computer Science Education / 02 · Versione 2.0.0**
 
 Strumenti didattici interattivi per lo studio dei sistemi di numerazione e dei metodi di conversione tra basi differenti.
 
@@ -76,7 +76,7 @@ Escape room, flashcard e risorse didattiche interattive per l'insegnamento della
 
 ## 07 / Versioni
 
-Consulta il [CHANGELOG](CHANGELOG.md) per le modifiche della versione 2.0.0. I collegamenti online puntano alla versione pubblicata su GitHub Pages; il ramo di sviluppo è separato fino al rilascio.
+Consulta il [CHANGELOG](CHANGELOG.md) per le modifiche della versione 2.0.0.
 
 ## 08 / Licenza
 

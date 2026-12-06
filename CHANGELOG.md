@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.0 — Candidata alla release
+## 2.0.0 — 6 dicembre 2026
 
 ### Interfaccia
 - Identità BASE / LAB e palette Track & Field.
@@ -20,4 +20,4 @@
 
 ### Collaudo
 - Verifica manuale funzionale, desktop, responsive, temi e stampa PDF riferita dal docente.
-- Pubblicazione su main e verifica del deployment ancora da effettuare.
+
