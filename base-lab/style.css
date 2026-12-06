@@ -78,3 +78,21 @@ body.base-lab {margin:0;max-width:none;padding:0;font-family:Arial,Helvetica,san
     .base-lab .tabellone-valore { overflow-wrap:anywhere; word-break:break-all; }
     .base-lab .tabellone-pannello { min-width:0; }
 }
+
+/* Modulo 02: sfrutta lo spazio disponibile per numeri di più cifre,
+   mantenendo la stessa disposizione flessibile del modulo 03. */
+@media screen {
+    .base-lab #input-base-n,
+    .base-lab #input-decimale[aria-describedby="errore-decimale"] {
+        flex: 1 1 220px;
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+    }
+}
+@media screen and (max-width: 480px) {
+    .base-lab #input-base-n,
+    .base-lab #input-decimale[aria-describedby="errore-decimale"] {
+        flex-basis: 100%;
+    }
+}
