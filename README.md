@@ -1,4 +1,4 @@
-<!-- Ripristinare il banner con ![SwappyBase — Sistemi di numerazione](./banner.svg) dopo il caricamento dell'asset approvato. -->
+![SwappyBase — Sistemi di numerazione](./banner.svg)
 
 # SwappyBase — Sistemi di numerazione
 
