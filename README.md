@@ -83,9 +83,11 @@ Escape room, flashcard e risorse didattiche interattive per l'insegnamento della
 
 La versione 2.1.0 introduce il rebranding SwappyBase, approvato il 7 dicembre 2026. La precedente release [v2.0.0](https://github.com/micsalv/convertitori-binari/releases/tag/v2.0.0) conserva lo storico di BASE / LAB.
 
-Il collaudo manuale pre-release riferito dal docente ha superato 38 verifiche su 38 (21 funzionali e 17 trasversali). La pubblicazione della nuova release è subordinata al merge e alla verifica del deployment.
+Il collaudo manuale pre-release riferito dal docente ha superato 38 verifiche su 38 (21 funzionali e 17 trasversali). Il rebranding è stato integrato tramite la [Pull Request #2](https://github.com/micsalv/convertitori-binari/pull/2). Il deployment pubblico è stato validato dal docente con 6 controlli su 6 e le impostazioni GitHub sono state aggiornate dal docente.
 
-Consulta il [CHANGELOG](CHANGELOG.md) per lo storico e le modifiche in preparazione.
+La versione 2.1.0 è operativa online dal 7 dicembre 2026.
+
+Consulta il [CHANGELOG](CHANGELOG.md) per lo storico delle versioni.
 
 ## 08 / Licenza
 
