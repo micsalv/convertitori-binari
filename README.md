@@ -1,16 +1,20 @@
-![BASE / LAB — Sistemi di numerazione](./banner.svg)
+<!-- Ripristinare il banner con ![SwappyBase — Sistemi di numerazione](./banner.svg) dopo il caricamento dell'asset approvato. -->
 
-# BASE / LAB - Sistemi di numerazione
+# SwappyBase — Sistemi di numerazione
 
-**Computer Science Education / 02 · Versione 2.0.0**
+**SALVEMINI / LAB · Computer Science Education / 02**
+
+*Comprendere. Convertire. Verificare.*
 
 Strumenti didattici interattivi per lo studio dei sistemi di numerazione e dei metodi di conversione tra basi differenti.
 
+SwappyBase è un'applicazione didattica dell'ecosistema SALVEMINI / LAB, già pubblicata con il nome BASE / LAB. Il rebranding conserva gli strumenti, gli algoritmi, i contenuti e gli indirizzi esistenti.
+
 Il progetto è rivolto a studenti e docenti della scuola secondaria di secondo grado, con particolare riferimento al Liceo Scientifico – opzione Scienze Applicate.
 
-**Autore:** [Michele Salvemini](https://github.com/micsalv)
+**Autore:** [Prof. Michele Salvemini](https://github.com/micsalv)
 
-[Accedi agli strumenti interattivi](https://micsalv.github.io/convertitori-binari/)
+[Accedi agli strumenti interattivi (versione pubblicata)](https://micsalv.github.io/convertitori-binari/)
 
 ## 01 / Strumenti disponibili
 
@@ -61,7 +65,8 @@ Ogni strumento comprende una scheda teorica, un esercizio guidato e la possibili
 ## 05 / Struttura del repository
 
 - `index.html`: accesso diretto al primo modulo.
-- `base-lab/`: stile e comportamento condivisi.
+- `base-lab/`: stile e comportamento condivisi; il nome tecnico storico è conservato per compatibilità.
+- `base-lab/assets/`: wordmark e favicon di SwappyBase.
 - `binario-decimale/`: conversioni binario-decimale.
 - `base-n/`: conversioni tra base N e decimale.
 - `potenze-di-2/`: conversioni mediante raggruppamento dei bit.
@@ -76,7 +81,9 @@ Escape room, flashcard e risorse didattiche interattive per l'insegnamento della
 
 ## 07 / Versioni
 
-Consulta il [CHANGELOG](CHANGELOG.md) per le modifiche della versione 2.0.0.
+La release pubblicata è [v2.0.0](https://github.com/micsalv/convertitori-binari/releases/tag/v2.0.0), con il nome BASE / LAB. Il rebranding SwappyBase è in preparazione sul ramo di sviluppo; la nuova release e il numero di versione non sono ancora approvati.
+
+Consulta il [CHANGELOG](CHANGELOG.md) per lo storico e le modifiche in preparazione.
 
 ## 08 / Licenza
 
@@ -88,4 +95,4 @@ Per ulteriori informazioni consultare il file [LICENSE](LICENSE).
 
 Se ritieni utile questo progetto, puoi sostenerne la diffusione assegnando una Star al repository o condividendolo con altri docenti.
 
-**Michele Salvemini · Computer Science Education**
+**Prof. Michele Salvemini · SALVEMINI / LAB · Computer Science Education**
