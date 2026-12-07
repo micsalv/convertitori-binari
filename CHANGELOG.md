@@ -1,6 +1,6 @@
 # Changelog
 
-## Non rilasciato — SwappyBase
+## 2.1.0 — SwappyBase (in preparazione)
 
 ### Identità e documentazione
 - Nuova denominazione SwappyBase, applicazione dell'ecosistema SALVEMINI / LAB.
@@ -17,8 +17,10 @@
 ### Collaudo
 - Confronto statico dei file e verifica degli hash del wordmark e della favicon rispetto ai master approvati.
 - Banner e Social Preview verificati tramite confronto degli hash Git con i file approvati.
-- Da completare: collaudo funzionale nel browser, accessibilità, temi, responsive, stampa PDF e verifica del deployment.
-- Numero della prossima release da approvare; nessuna pubblicazione effettuata.
+- Collaudo manuale pre-release riferito dal docente: 38/38 verifiche superate, di cui 6 nel modulo 01, 8 nel modulo 02, 7 nel modulo 03 e 17 trasversali.
+- Verificati nei test riferiti: conversioni, casi limite, sincronizzazione, wordmark, favicon, navigazione, sezioni didattiche, tre temi, persistenza, layout a 320/390/768/1920 px, tastiera e focus, animazioni, stampa PDF e console.
+- Versione 2.1.0 approvata il 7 dicembre 2026; data di pubblicazione da definire dopo il merge e il controllo del deployment.
+- Restano aperti: verifiche ufficiali delle anteriorità del nome e del simbolo, licenze tipografiche complete e verifica del deployment. Il collaudo manuale non costituisce certificazione di accessibilità.
 
 ## 2.0.0 — 6 dicembre 2026
 
