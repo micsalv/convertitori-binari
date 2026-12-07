@@ -2,7 +2,7 @@
 
 # SwappyBase — Sistemi di numerazione
 
-**SALVEMINI / LAB · Computer Science Education / 02**
+**SALVEMINI / LAB · Computer Science Education / 02 · Versione 2.1.0**
 
 *Comprendere. Convertire. Verificare.*
 
@@ -81,7 +81,9 @@ Escape room, flashcard e risorse didattiche interattive per l'insegnamento della
 
 ## 07 / Versioni
 
-La release pubblicata è [v2.0.0](https://github.com/micsalv/convertitori-binari/releases/tag/v2.0.0), con il nome BASE / LAB. Il rebranding SwappyBase è in preparazione sul ramo di sviluppo; la nuova release e il numero di versione non sono ancora approvati.
+La versione 2.1.0 introduce il rebranding SwappyBase, approvato il 7 dicembre 2026. La precedente release [v2.0.0](https://github.com/micsalv/convertitori-binari/releases/tag/v2.0.0) conserva lo storico di BASE / LAB.
+
+Il collaudo manuale pre-release riferito dal docente ha superato 38 verifiche su 38 (21 funzionali e 17 trasversali). La pubblicazione della nuova release è subordinata al merge e alla verifica del deployment.
 
 Consulta il [CHANGELOG](CHANGELOG.md) per lo storico e le modifiche in preparazione.
 
