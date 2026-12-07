@@ -1,5 +1,24 @@
 # Changelog
 
+## Non rilasciato — SwappyBase
+
+### Identità e documentazione
+- Nuova denominazione SwappyBase, applicazione dell'ecosistema SALVEMINI / LAB.
+- Wordmark GPT-SB01 Evolution v01 e favicon approvati; integrazione nelle tre pagine dei moduli.
+- Aggiornamento del titolo e del collegamento nella pagina di ingresso, titoli dei moduli, firma dell'ecosistema e README.
+- Preparazione dei metadati di condivisione; banner e Social Preview approvati, da integrare prima della pubblicazione.
+
+### Compatibilità
+- Repository, indirizzi GitHub Pages, directory dei moduli e storico delle release invariati.
+- Quattro script JavaScript e tre fogli di stile specifici dei moduli invariati rispetto alla base di sviluppo.
+- Contenuti, algoritmi, navigazione, sezioni didattiche e preferenza del tema preservati nei sorgenti.
+- Licenza MIT invariata.
+
+### Collaudo
+- Confronto statico dei file e verifica degli hash del wordmark e della favicon rispetto ai master approvati.
+- Da completare: caricamento degli asset di pubblicazione, collaudo funzionale nel browser, accessibilità, temi, responsive, stampa PDF e verifica del deployment.
+- Numero della prossima release da approvare; nessuna pubblicazione effettuata.
+
 ## 2.0.0 — 6 dicembre 2026
 
 ### Interfaccia
