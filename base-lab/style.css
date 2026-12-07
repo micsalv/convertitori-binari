@@ -1,4 +1,4 @@
-/* BASE / LAB - stile condiviso, versione di sviluppo */
+/* SwappyBase - stile condiviso */
 @media screen {
 :root[data-tema] {
  color-scheme:light; --colore-sfondo-pagina:#f5f4f0; --colore-sfondo-card:#fff; --colore-sfondo-soft:#e9edf3; --colore-testo:#111b31; --colore-testo-secondario:#536174; --colore-testo-chiaro:#536174; --colore-bordo:#b7c1d0; --colore-accento:#b43b11; --colore-accento-testo:#fff; --colore-attivo:#ffe6d9; --colore-tasto-spento:#e9edf3; --colore-titolo:#111b31; --colore-primario:#111b31; --colore-focus:#164eb2; --colore-errore:#a51d24; --colore-sfondo-errore:#fff0ef; --colore-bordo-errore:#b14c50; --tabellone-sfondo:#111b31; --tabellone-testo:#fff; --tabellone-secondario:#d5dde9; --tabellone-uno:#111b31; --tabellone-zero:#111b31; --tabellone-bordo:#43516a; --raggio:5px; --raggio-piccolo:5px; --ombra:none;
@@ -200,5 +200,14 @@ body.base-lab {margin:0;max-width:none;padding:0;font-family:Arial,Helvetica,san
         width: auto;
         min-width: 3ch;
         padding: 4px 8px;
+    }
+}
+
+/* Marchio di prodotto: master GPT-SB01 Evolution v01. */
+@media screen {
+    .lab-brand { min-width: 0; max-width: 100%; }
+    .lab-brand img { display: block; width: 216px; max-width: 100%; height: auto; }
+    @media (max-width: 480px) {
+        .lab-brand img { width: 184px; }
     }
 }
