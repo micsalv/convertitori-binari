@@ -1,4 +1,4 @@
-![SwappyBase — Sistemi di numerazione](./banner.svg)
+![SwappyBase - Sistemi di numerazione](./banner.svg)
 
 # SwappyBase — Sistemi di numerazione
 
