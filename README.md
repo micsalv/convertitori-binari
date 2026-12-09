@@ -1,6 +1,6 @@
 ![SwappyBase - Sistemi di numerazione](./banner.svg)
 
-# SwappyBase — Sistemi di numerazione
+# SwappyBase - Sistemi di numerazione
 
 **SALVEMINI / LAB · Computer Science Education / 02 · Versione 2.1.0**
 
